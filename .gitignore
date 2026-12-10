@@ -1,0 +1,8 @@
+# generated database + python noise
+*.db
+__pycache__/
+*.pyc
+.DS_Store
+
+# working notes — never published
+REVIEW_NOTES.md
