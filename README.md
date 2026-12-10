@@ -6,7 +6,7 @@ can run the work instead of taking my word for it.
 
 **Adam Goodman** · Waverly, Nebraska
 
-[LinkedIn](https://linkedin.com/in/a-goodman-ne) · [Technical writing](https://analytics.fixelsmith.com)
+[LinkedIn](https://linkedin.com/in/a-goodman-ne) · [Technical writing](https://analytics.fixelsmith.com) · [Presentation work samples](https://github.com/Goodfam2025/presentation-portfolio)
 
 ---
 
@@ -111,3 +111,13 @@ Python (pandas, pipelines, validation) · React / FastAPI / Express · Git, auto
 
 **Education:** MBA, Western Governors University, April 2026 · B.S. Political Science, Cum
 Laude, Liberty University · B.S./M.S. Information Technology in progress
+
+---
+
+## Related
+
+- [Presentation portfolio](https://github.com/Goodfam2025/presentation-portfolio) — executive
+  slide reconstructions with change logs defending every edit and everything deliberately left
+  alone
+- [Technical writing](https://analytics.fixelsmith.com) — SQL, fraud detection, public-sector
+  analytics
