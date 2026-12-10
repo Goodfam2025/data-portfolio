@@ -27,11 +27,11 @@ built the analytics for it.
 
 | | Capability | The question it answers | Evidence |
 |---|---|---|---|
-| **01** | **Analytical judgment** | Can you decide what to measure before you build? | [Product-loss program from zero](cases/01-product-loss-program/) |
+| **01** | **Analytical judgment** | Can you decide what to measure before you build anything? | [Product-loss program from zero](cases/01-product-loss-program/) |
 | **02** | **Business ownership** | Can you make a number move and explain why? | [15-KPI operations scoreboard](cases/02-kpi-scoreboard/) |
 | **03** | **Engineering discipline** | Will it still work next month? | [Paper schedules to a 200-person platform](cases/03-scheduling-platform/) |
 | **04** | **Financial fluency** | Can you turn reporting into a budget result? | [Budget recovery: $400K over to $814K under](cases/04-budget-recovery/) |
-| **05** | **Regulated-domain rigor** | Do you understand audits, rules, and evidence? | [Backtesting a fraud rule before it ships](cases/05-fraud-rule-backtesting/) |
+| **05** | **Regulated-domain rigor** | Do you understand audits, rules and evidence? | [Backtesting a fraud rule before it ships](cases/05-fraud-rule-backtesting/) |
 
 Each case marks its own status at the top. Some are complete and runnable. Some are in progress and
 say so. I would rather show you an honest work in progress than pad the list.
