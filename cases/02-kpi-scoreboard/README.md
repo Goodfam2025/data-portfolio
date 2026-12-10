@@ -38,7 +38,7 @@ metric had to be *actionable by a named person* or it did not go on the board.
 
 | Domain | What it answers | Example measures |
 |---|---|---|
-| **Delivery** | Did the customer get what they were promised, when they were promised it? | On-time delivery, service failures |
+| **Delivery** | Did the customer receive their deliverables on time? | On-time delivery, service failures |
 | **Productivity** | Are we converting labor into output efficiently? | Cases per hour, miles, stops per route |
 | **Cost** | Where is the money going that should not be? | Overtime, labor cost per case |
 | **Quality** | What are we losing, and where? | Product loss (shrink), credits, returns |

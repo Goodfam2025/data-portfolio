@@ -29,9 +29,9 @@ Four questions, in this order, because each one can end the conversation:
 | # | Check | The question that ends the idea |
 |---|---|---|
 | 1 | **Alert volume** | Can the queue survive this volume? |
-| 2 | **Precision** | When we are right, are we right enough to keep investigators' trust? |
-| 3 | **Overlap** | Is this rule telling us anything the live rules do not? |
-| 4 | **Threshold sensitivity** | Does a different setting make it work, or is it not viable at all? |
+| 2 | **Precision** | Do we always provide enough evidence to keep the investigators' confidence when we are correct? |
+| 3 | **Overlap** | Does this rule offer any insight that the live rules do not? |
+| 4 | **Threshold sensitivity** | Is it possible to make this work with different settings? Or is it completely unfeasible? |
 
 Check 3 kills more bad ideas than the other three combined. A rule that is accurate and fully
 redundant adds nothing but workload.
