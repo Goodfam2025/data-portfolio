@@ -28,7 +28,7 @@ Four questions, in this order, because each one can end the conversation:
 
 | # | Check | The question that ends the idea |
 |---|---|---|
-| 1 | **Alert volume** | Can the queue survive this volume? |
+| 1 | **Alert volume** | Can the investigators' queue survive this many alerts? |
 | 2 | **Precision** | Do we always provide enough evidence to keep the investigators' confidence when we are correct? |
 | 3 | **Overlap** | Does this rule offer any insight that the live rules do not? |
 | 4 | **Threshold sensitivity** | Is it possible to make this work with different settings? Or is it completely unfeasible? |
