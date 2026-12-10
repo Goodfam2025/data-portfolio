@@ -1,7 +1,7 @@
--- Check 2 — PRECISION AGAINST KNOWN OUTCOMES
+-- Check 2: PRECISION AGAINST KNOWN OUTCOMES
 -- Of the alerts the rule would have raised where the outcome is actually known,
 -- how many were confirmed fraud? Alerts with no resolved outcome are reported
--- separately rather than counted as failures — they are not yet evidence either way.
+-- separately rather than counted as failures. They are not yet evidence either way.
 --
 -- This is the number that decides whether investigators will keep taking the rule
 -- seriously. A rule that is wrong most of the time teaches the queue to ignore it.

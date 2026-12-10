@@ -1,4 +1,4 @@
--- Check 1 — ALERT VOLUME
+-- Check 1: ALERT VOLUME
 -- Before asking whether a rule is accurate, ask whether the queue can survive it.
 -- A rule that is right 90% of the time but generates 40,000 alerts is not a rule,
 -- it is a backlog.

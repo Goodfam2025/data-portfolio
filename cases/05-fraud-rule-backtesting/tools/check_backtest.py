@@ -3,7 +3,7 @@
 
 Builds the synthetic dataset in memory, runs the four checks, and asserts the
 invariants that make the method meaningful. If any of these break, the case study
-is wrong — not the reader.
+is wrong, not the reader.
 
 Exit code 0 on PASS.
 """
@@ -59,7 +59,7 @@ def main() -> int:
     if orphans:
         errors += fail(f"{orphans} live alerts reference a missing transaction")
 
-    print("Check 1 — alert volume")
+    print("Check 1: alert volume")
     cand_daily = conn.execute(
         """
         SELECT COUNT(*), COUNT(DISTINCT t.txn_date)
@@ -73,9 +73,9 @@ def main() -> int:
     print(f"  candidate alerts .................. {cand_total}")
     print(f"  candidate alerts per day .......... {cand_total / max(cand_days, 1):.1f}")
     if cand_total == 0:
-        errors += fail("candidate rule never fires — nothing to backtest")
+        errors += fail("candidate rule never fires, so there is nothing to backtest")
 
-    print("Check 2 — precision on known outcomes")
+    print("Check 2: precision on known outcomes")
     p = conn.execute(
         """
         SELECT COUNT(*), SUM(outcome_known), SUM(is_confirmed_fraud)
@@ -93,10 +93,10 @@ def main() -> int:
     print(f"  precision on resolved ............. {precision:.3f}")
     if precision < CHOSEN_PRECISION_FLOOR:
         errors += fail(
-            f"precision {precision:.3f} below floor {CHOSEN_PRECISION_FLOOR} — rule is not worth shipping"
+            f"precision {precision:.3f} below floor {CHOSEN_PRECISION_FLOOR}, so the rule is not worth shipping"
         )
 
-    print("Check 3 — overlap with live rules")
+    print("Check 3: overlap with live rules")
     redundant = conn.execute(
         """
         SELECT COUNT(DISTINCT la.txn_id)
@@ -114,10 +114,10 @@ def main() -> int:
     print(f"  net new alerts .................... {alerts - redundant}")
     if pct >= MAX_REDUNDANCY_PCT:
         errors += fail(
-            f"redundancy {pct:.1f}% at or above {MAX_REDUNDANCY_PCT}% — rule re-raises the existing queue"
+            f"redundancy {pct:.1f}% at or above {MAX_REDUNDANCY_PCT}%, so the rule re-raises the existing queue"
         )
 
-    print("Check 4 — threshold sensitivity")
+    print("Check 4: threshold sensitivity")
     rows = conn.execute(
         """
         SELECT g.threshold_cents, COUNT(*)
@@ -142,9 +142,9 @@ def main() -> int:
 
     print()
     if errors:
-        print(f"FAIL — {errors} assertion(s) failed")
+        print(f"FAIL: {errors} assertion(s) failed")
         return 1
-    print("PASS — backtest builds, the rule has signal, and it is not redundant")
+    print("PASS: backtest builds, the rule has signal, and it is not redundant")
     return 0
 
 

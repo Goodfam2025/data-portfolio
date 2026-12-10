@@ -1,4 +1,4 @@
--- Check 3 — OVERLAP WITH EXISTING RULES
+-- Check 3: OVERLAP WITH EXISTING RULES
 -- The check that kills more bad ideas than the other three combined.
 --
 -- A candidate rule can look excellent in isolation and still be worthless: if 80%

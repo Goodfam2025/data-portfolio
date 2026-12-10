@@ -98,7 +98,7 @@ def main() -> int:
     if FAILURES:
         print(f"FAILED: {len(FAILURES)} check(s)")
         return 1
-    print("PASS — reconstruction builds and reproduces the recorded result")
+    print("PASS: reconstruction builds and reproduces the recorded result")
     return 0
 
 

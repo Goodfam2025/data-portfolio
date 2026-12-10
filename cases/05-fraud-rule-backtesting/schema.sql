@@ -1,4 +1,4 @@
--- Case 05 — synthetic transaction table for fraud-rule backtesting
+-- Case 05: synthetic transaction table for fraud-rule backtesting
 -- Grain: one row per transaction.
 -- Nothing here is real. See ../../DATA_POLICY.md.
 

@@ -1,9 +1,9 @@
--- Check 4 — THRESHOLD SENSITIVITY
+-- Check 4: THRESHOLD SENSITIVITY
 -- A rule's precision and volume are both functions of its threshold. Reporting a
 -- single number hides the trade-off that actually decides the setting.
 --
 -- Read this table as: pick the row that the queue can survive. If no row is both
--- affordable and accurate, the rule is not ready — that is a valid answer and it
+-- affordable and accurate, the rule is not ready. That is a valid answer, and it
 -- is the answer most of the time.
 
 WITH candidates AS (

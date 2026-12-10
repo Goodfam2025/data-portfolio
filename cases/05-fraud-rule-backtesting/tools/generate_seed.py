@@ -2,7 +2,7 @@
 """Deterministic synthetic seed generator for the fraud-rule backtesting case.
 
 Builds a transactions table with a real but imperfect signal, so that a candidate
-rule can have genuinely good precision without being perfect — which is the whole
+rule can have genuinely good precision without being perfect, which is the whole
 point of backtesting it instead of trusting it.
 
 Fixed seed: every run produces identical output.
@@ -29,7 +29,7 @@ def fraud_probability(amount_cents: int, prior_returns: int, age_days: int) -> f
     """A deliberately imperfect fraud signal.
 
     Fraud is more likely with a higher amount, more prior returns, and a newer
-    account. The interaction term is the strongest effect — which is exactly what
+    account. The interaction term is the strongest effect, which is exactly what
     makes the candidate rule look good, and why the overlap and threshold checks
     still matter.
     """

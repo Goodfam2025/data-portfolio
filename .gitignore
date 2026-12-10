@@ -4,5 +4,5 @@ __pycache__/
 *.pyc
 .DS_Store
 
-# working notes — never published
+# working notes, not for publication
 REVIEW_NOTES.md

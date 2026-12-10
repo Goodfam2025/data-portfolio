@@ -1,4 +1,4 @@
--- Case 01 — product-loss model
+-- Case 01: product-loss model
 -- Dialect: SQLite (portable to PostgreSQL / Snowflake with type changes noted inline).
 --
 -- Grain rules:

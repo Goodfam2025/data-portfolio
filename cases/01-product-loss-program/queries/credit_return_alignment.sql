@@ -4,7 +4,7 @@
 -- no credit is money the customer was charged for product they did not keep. A
 -- credit with no return is money given away with no physical event behind it.
 -- Both are loss, and neither shows up in a loss chart because neither is a loss
--- *event* — they are a gap between two systems.
+-- *event*. They are a gap between two systems.
 --
 -- Three buckets:
 --   1. returns with no credit at all
