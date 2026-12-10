@@ -4,7 +4,7 @@ Case studies from five years of building the reporting systems people actually r
 plus the SQL, the data models, and the code behind them, rebuilt on synthetic data so you can run
 the work instead of taking my word for it.
 
-**Adam Goodman** · Waverly, Nebraska
+**Adam Goodman** · Nebraska
 
 [LinkedIn](https://linkedin.com/in/a-goodman-ne) · [Technical writing](https://analytics.fixelsmith.com) · [Presentation work samples](https://github.com/Goodfam2025/presentation-portfolio)
 
